@@ -1,0 +1,8 @@
+n=1e6 cflags=-O3 reps=9 seq=2.93 ms
+variante,T1,T2,T4,T8,T16
+only_simd,5.92ms(0.49x),5.32ms(0.55x),6.65ms(0.44x),6.15ms(0.48x),7.22ms(0.41x)
+for_simd,5.95ms(0.49x),6.41ms(0.46x),9.47ms(0.31x),11.93ms(0.25x),26.94ms(0.11x)
+only_for,5.74ms(0.51x),6.48ms(0.45x),9.22ms(0.32x),13.38ms(0.22x),23.41ms(0.12x)
+blocos,2.46ms(1.19x),2.75ms(1.07x),3.14ms(0.93x),3.34ms(0.88x),11.05ms(0.26x)
+usuario,6.10ms(0.48x),7.02ms(0.42x),7.72ms(0.38x),11.26ms(0.26x),21.25ms(0.14x)
+usuario_pretoque,3.09ms(0.95x),3.21ms(0.91x),3.38ms(0.87x),3.51ms(0.83x),10.16ms(0.29x)

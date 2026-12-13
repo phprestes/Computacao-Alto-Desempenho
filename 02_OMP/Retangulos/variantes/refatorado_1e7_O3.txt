@@ -1,0 +1,6 @@
+n=1e7 cflags=-O3 reps=9 seq=37.73 ms
+variante,T1,T2,T4,T8,T16
+usuario,47.87ms(0.79x),45.50ms(0.83x),56.68ms(0.67x),76.72ms(0.49x),94.13ms(0.40x)
+usuario_pretoque,39.67ms(0.95x),39.48ms(0.96x),41.98ms(0.90x),40.92ms(0.92x),48.40ms(0.78x)
+blocos,29.72ms(1.27x),31.22ms(1.21x),31.70ms(1.19x),33.31ms(1.13x),44.79ms(0.84x)
+usuario_refatorado,29.19ms(1.29x),29.15ms(1.29x),30.53ms(1.24x),32.59ms(1.16x),37.48ms(1.01x)
